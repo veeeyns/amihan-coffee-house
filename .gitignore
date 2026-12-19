@@ -1,0 +1,5 @@
+.local-orders.json
+.local-orders.json.tmp
+node_modules/
+.env
+.env.*

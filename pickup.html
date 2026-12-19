@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Order for pickup · Amihan Coffee House</title>
+<link rel="stylesheet" href="style.css"><link rel="stylesheet" href="dashboard.css"><link rel="stylesheet" href="pickup.css">
+<script src="pickup.js" defer></script>
+</head><body class="staff">
+<header class="staff-header"><div class="shell top">
+<a class="brand" href="index.html"><span class="emblem" aria-hidden="true">☀</span><span>Amihan<small>COFFEE HOUSE</small></span></a>
+<a class="site-link" href="index.html#menu">Back to menu</a>
+</div></header>
+<main class="shell pickup">
+<div class="heading"><div><h1>Order for <em>pickup.</em></h1><p>Choose your favorites and request a pickup time.</p></div></div>
+<p class="demo-notice"><strong>Portfolio demo</strong><span>Use sample details. No payment is collected.</span></p>
+<p id="feedback" role="status"></p>
+<form id="order-form" class="workspace" hidden>
+  <section class="panel detail" aria-labelledby="choose-heading"><h2 id="choose-heading">Menu</h2><div id="menu-options"></div></section>
+  <section class="panel detail" aria-labelledby="pickup-heading">
+    <h2 id="pickup-heading">Pickup details</h2>
+    <label for="name">Name for the order</label><input id="name" name="name" required maxlength="80" autocomplete="name">
+    <label for="time">Preferred pickup time today</label><input id="time" name="time" type="time" required>
+    <label for="note">Order note <small>(optional)</small></label><textarea id="note" name="note" rows="2" maxlength="240"></textarea>
+    <div class="total"><strong>Order total</strong><strong id="cart-total" aria-live="polite">₱0</strong></div>
+    <p class="muted">Pay when you pick up. Amihan will confirm your pickup time on this site.</p>
+    <button class="primary" type="submit">Place pickup order</button>
+  </section>
+</form>
+<section id="order-status" class="panel detail" hidden></section>
+</main></body></html>

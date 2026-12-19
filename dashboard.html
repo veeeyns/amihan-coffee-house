@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f7f4eb">
+  <title>Pickup orders · Amihan Coffee House</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="dashboard.css">
+  <script src="dashboard.js" defer></script>
+</head>
+<body class="staff">
+  <a class="skip" href="#orders">Skip to order queue</a>
+  <header class="staff-header">
+    <div class="shell top">
+      <a class="brand" href="index.html" aria-label="Amihan Coffee House homepage">
+        <span class="emblem" aria-hidden="true">☀</span><span>Amihan<small>COFFEE HOUSE</small></span>
+      </a>
+      <a class="site-link" href="index.html">View café site <span aria-hidden="true">↗</span></a>
+    </div>
+  </header>
+  <main class="shell">
+    <div class="heading">
+      <div><h1>Pickup <em>orders.</em></h1><p>Review orders and manage the pickup queue.</p></div>
+      <button id="reset" class="secondary" type="button">Reset demo</button>
+      <button id="logout" class="secondary" type="button" hidden>Sign out</button>
+    </div>
+    <p class="demo-notice"><strong>Portfolio demo</strong><span>Sample orders only. Changes stay in this browser. Customer emails are simulated.</span></p>
+    <form id="staff-login" class="panel detail proposal" hidden>
+      <h2>Staff sign-in</h2>
+      <label for="staff-password">Staff password</label>
+      <input id="staff-password" name="password" type="password" required autocomplete="current-password">
+      <button class="primary" type="submit">Sign in</button>
+      <p id="login-error" class="muted" role="status"></p>
+    </form>
+    <div id="staff-queue">
+    <div class="stats" aria-label="Order summary">
+      <div><span>Needs review</span><strong id="count-new">0</strong></div>
+      <div><span>Confirmed</span><strong id="count-confirmed">0</strong></div>
+      <div><span>Ready for pickup</span><strong id="count-ready">0</strong></div>
+      <div><span>Picked up</span><strong id="count-completed">0</strong></div>
+    </div>
+    <div class="workspace">
+      <section class="panel queue" id="orders" tabindex="-1" aria-labelledby="queue-title">
+        <div class="panel-head"><h2 id="queue-title">Order queue</h2><span id="results"></span></div>
+        <div class="controls">
+          <div><label for="search">Search orders</label><input id="search" type="search" placeholder="Name or order number"></div>
+          <div><label for="filter">Status</label><select id="filter"><option value="">All statuses</option><option value="new">Needs review</option><option value="proposed">New time offered</option><option value="confirmed">Confirmed</option><option value="ready">Ready for pickup</option><option value="completed">Picked up</option><option value="declined">Declined</option></select></div>
+        </div>
+        <ul id="order-list" aria-label="Pickup orders"></ul>
+      </section>
+      <section class="panel detail" id="detail" aria-labelledby="detail-title"></section>
+    </div>
+    </div>
+    <p id="notice" class="sr" role="status"></p>
+    <noscript><p>Enable JavaScript to use this order dashboard.</p></noscript>
+  </main>
+</body>
+</html>

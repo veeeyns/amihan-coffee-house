@@ -1,0 +1,139 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <meta name="theme-color" content="#f7f4e9">
+    <meta name="description"
+        content="Explore the menu and coastal setting of Amihan Coffee House, a fictional beachfront café in La Union.">
+    <title>Amihan Coffee House · La Union</title>
+    <link rel="stylesheet" href="style.css">
+    <script defer src="site.js"></script>
+</head>
+
+<body><a class="skip" href="#main">Skip to content</a>
+    <header>
+        <div class="container mast"><a class="brand" href="#home" aria-label="Amihan Coffee House home"><span
+                    class="emblem" aria-hidden="true">☀</span><span>Amihan<small>COFFEE HOUSE</small></span></a>
+            <nav aria-label="Main navigation"><a href="#menu">Menu</a><a href="#story">Our story</a><a
+                    href="#visit">Visit us <span aria-hidden="true">↗</span></a></nav>
+        </div>
+    </header>
+    <main id="main">
+        <section class="hero container" id="home">
+            <div class="intro">
+                <p class="eyebrow"><span></span> LA UNION, PHILIPPINES</p>
+                <h1>Coffee on<br><em>the coast.</em></h1>
+                <p class="dek">A beachfront café in La Union. Pull up a chair for sea salt lattes, warm pandesal, and a
+                    little ocean air.</p><a class="button" href="#menu">Explore the menu <b aria-hidden="true">↓</b></a>
+            </div>
+            <figure class="cover"><img src="assets/coastal-latte.jpg"
+                    alt="An iced latte on a sunlit wooden counter overlooking the sea" fetchpriority="high">
+                <figcaption>House favorite <i>Sea salt latte</i></figcaption>
+            </figure>
+        </section>
+        <section id="menu" class="menu">
+            <div class="container">
+                <div class="menuhead">
+                    <h2>On the <em>menu.</em></h2>
+                    <div class="filters" hidden aria-label="Filter menu" role="group"><button type="button"
+                            aria-pressed="true" data-filter="All">All</button><button type="button" aria-pressed="false"
+                            data-filter="Coffee">Coffee</button><button type="button" aria-pressed="false"
+                            data-filter="Coolers">Coolers</button><button type="button" aria-pressed="false"
+                            data-filter="Bakery">Bakery</button></div>
+                </div>
+                <div class="items">
+                    <article data-category="Coffee">
+                        <div>
+                            <h3>Sea salt latte</h3>
+                            <p>Double espresso, fresh milk, sea salt cream.</p>
+                        </div><span class="price">₱185</span>
+                    </article>
+                    <article data-category="Coffee">
+                        <div>
+                            <h3>Amihan cold brew</h3>
+                            <p>Slow-steeped coffee, served over ice.</p>
+                        </div><span class="price">₱155</span>
+                    </article>
+                    <article data-category="Coffee">
+                        <div>
+                            <h3>Flat white</h3>
+                            <p>A double shot under silky steamed milk.</p>
+                        </div><span class="price">₱145</span>
+                    </article>
+                    <article data-category="Coolers">
+                        <div>
+                            <h3>Calamansi soda</h3>
+                            <p>Fresh calamansi, soda water, cane syrup.</p>
+                        </div><span class="price">₱125</span>
+                    </article>
+                    <article data-category="Coolers">
+                        <div>
+                            <h3>Buko cold foam</h3>
+                            <p>Coconut water with a cloud of coconut cream.</p>
+                        </div><span class="price">₱155</span>
+                    </article>
+                    <article data-category="Bakery">
+                        <div>
+                            <h3>Butter & sea salt pandesal</h3>
+                            <p>Two warm rolls, salted butter on the side.</p>
+                        </div><span class="price">₱95</span>
+                    </article>
+                    <article data-category="Bakery">
+                        <div>
+                            <h3>Tablea brownie</h3>
+                            <p>Dark cacao, a soft center, a pinch of salt.</p>
+                        </div><span class="price">₱115</span>
+                    </article>
+                </div><span class="sr" role="status" id="filter-status"></span>
+            </div>
+        </section>
+        <section id="story" class="container story">
+            <div class="storyhead">
+                <h2>Between <em>waves.</em></h2>
+                <p>Amihan takes its name from the northeast wind. We imagined a spot on the La Union coast where you
+                    could come in sandy-footed, split a basket of pandesal, and stay for a second cup.</p>
+            </div>
+            <div class="gallery">
+                <figure><img src="assets/pandesal.jpg" alt="Golden pandesal rolls on a ceramic plate" loading="lazy">
+                    <figcaption>Pandesal, fresh from the oven</figcaption>
+                </figure>
+                <figure><img src="assets/counter.jpg" alt="Sunlight across the café’s timber counter and stools"
+                        loading="lazy">
+                    <figcaption>A seat at the counter</figcaption>
+                </figure>
+                <figure><img src="assets/shore.jpg" alt="Pale blue surf along the La Union coast" loading="lazy">
+                    <figcaption>The view from the shore</figcaption>
+                </figure>
+            </div>
+        </section>
+        <section id="visit">
+            <div class="container visit">
+                <div>
+                    <p class="eyebrow">VISIT US</p>
+                    <h2>Find us by <em>the sea.</em></h2>
+                    <p>San Juan, La Union · Philippines</p><a class="map"
+                        href="https://www.google.com/maps/search/?api=1&amp;query=San+Juan+La+Union+Philippines">Explore
+                        the area on Maps ↗</a>
+                </div>
+                <div class="hours">
+                    <h3>Opening hours</h3>
+                    <dl>
+                        <div>
+                            <dt>Monday – Friday</dt>
+                            <dd>7am – 5pm</dd>
+                        </div>
+                        <div>
+                            <dt>Saturday & Sunday</dt>
+                            <dd>7am – 6pm</dd>
+                        </div>
+                    </dl><small>Amihan is a fictional café. Menu and hours are for this portfolio demo.</small>
+                </div>
+            </div>
+        </section>
+    </main>
+    <footer class="container"><span>Amihan Coffee House</span><a href="#home">Back to top ↑</a></footer>
+</body>
+
+</html>

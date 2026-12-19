@@ -67,7 +67,7 @@ const server = http.createServer(async (req, res) => {
     const { pathname } = new URL(req.url, "http://localhost");
     if (req.method === "GET" && pathname === "/health") return json(res, 200, { ok: true });
     if ((!hosted && !allowedOrigins.has("http://" + req.headers.host)) ||
-        (req.headers.origin && !allowedOrigins.has(req.headers.origin))) {
+      (req.headers.origin && !allowedOrigins.has(req.headers.origin))) {
       return json(res, 403, { error: "Open the demo at its official address." });
     }
     if (req.method === "GET" && assets.has(pathname)) {

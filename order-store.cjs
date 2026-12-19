@@ -8,7 +8,7 @@ function createFileStore(file) {
     orders = next;
   }
   return {
-    init() {},
+    init() { },
     list: () => orders.slice(0, 100),
     find: ({ id, token }) => orders.find(order => id ? order.id === id : order.token === token),
     create(order) {

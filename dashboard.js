@@ -119,7 +119,7 @@ function renderDetail() {
     '<form class="proposal" hidden><label for="proposal-time">Suggest a new pickup time</label><div>' +
     '<input type="time" id="proposal-time" required><button class="primary" type="submit">Save proposed time</button></div></form>' +
     (connected ? "" : '<details class="messages"><summary>Customer notification preview</summary>' +
-    (messages ? "<ol>" + messages + "</ol>" : '<p class="muted">Status updates will appear here.</p>') + "</details>");
+      (messages ? "<ol>" + messages + "</ol>" : '<p class="muted">Status updates will appear here.</p>') + "</details>");
 }
 
 function render() {
